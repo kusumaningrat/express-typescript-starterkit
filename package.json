@@ -17,7 +17,8 @@
     "express": "^5.2.1",
     "pg": "^8.20.0",
     "slugify": "^1.6.9",
-    "winston": "^3.19.0"
+    "winston": "^3.19.0",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@prisma/adapter-pg": "^7.7.0",
